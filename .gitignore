@@ -1,0 +1,16 @@
+# Dataset
+assignment2-dataset/
+
+# Model weights & runs
+*.pt
+*.pth
+runs/
+auair-rtdetr/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.env
